@@ -1,16 +1,23 @@
 ## Hi there 👋
+Интерес к бэкенд‑разработке возник во время учёбы в университете — я выбрал это направление и начал с первых шагов в создании серверной части приложений. Очень быстро понял, что мне по‑настоящему нравится: разбираться со сложностями, находить и исправлять собственные ошибки, а потом с удовлетворением наблюдать, как код начинает работать чётко и стабильно. Это ощущение результата вдохновляет меня постоянно развиваться. Чтобы прокачивать навыки, самостоятельно решаю задачи на LeetCode — это помогает тренировать алгоритмическое мышление и готовиться к реальным инженерным вызовам.
+Технологии и инструменты:
+Язык программирования: Go (Golang).
+Стандартные библиотеки Go:
+-fmt;
+-encoding/json;
+-database/sql;
+-time;
+-strings;
+-math/rand;
+-os;
+-io, io/fs;
+-net/http.
+Системы управления базами данных: SQL Server Managment Studio, SQLite.
+Системы контроля версий: Git, GitHub.
+Инструменты разработки: VS Code, Docker.
+Форматы данных и протоколы: JSON, HTTP, REST API.
+Связь со  мной: 
+Телеграмм:https://t.me/tihonchu
+Инстаграм:https://www.instagram.com/tihonchu
+Статус занятости: Студент очной формы 
 
-<!--
-**Vladislav-Tihonchuk/Vladislav-Tihonchuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
